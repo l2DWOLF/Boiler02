@@ -1,0 +1,643 @@
+{
+  "categories": [
+    {
+      "id": "tequila",
+      "order": 1,
+      "name": {
+        "en": "Tequila",
+        "he": "טקילה"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "tequila",
+          "order": 1,
+          "name": {
+            "en": "Tequila",
+            "he": "טקילה"
+          },
+          "items": [
+            {
+              "id": "don_julio_1942",
+              "order": 1,
+              "name": {
+                "en": "Don Julio 1942",
+                "he": "דון חוליו 1942"
+              },
+              "price": "124 / 240",
+              "inStock": true
+            },
+            {
+              "id": "clase_azul",
+              "order": 2,
+              "name": {
+                "en": "Clase Azul",
+                "he": "קלאס אזול"
+              },
+              "price": "124 / 240",
+              "inStock": true
+            },
+            {
+              "id": "cincoro_gold",
+              "order": 3,
+              "name": {
+                "en": "Cincoro Gold",
+                "he": "סינקורו גולד"
+              },
+              "price": "124 / 240",
+              "inStock": true
+            },
+            {
+              "id": "herradura_plata",
+              "order": 4,
+              "name": {
+                "en": "Herradura Plata",
+                "he": "הרדורה פלטה"
+              },
+              "price": "26 / 50",
+              "inStock": true
+            },
+            {
+              "id": "herradura_anejo",
+              "order": 5,
+              "name": {
+                "en": "Herradura Anejo",
+                "he": "הרדורה אנייחו"
+              },
+              "price": "34 / 62",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ouzo_/_aperitif_/_digestif",
+      "order": 2,
+      "name": {
+        "en": "Ouzu / Aperitif / digestif",
+        "he": "אניס / אפריטיף / דיגסטיף"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "ouzo_/_anise",
+          "order": 1,
+          "name": {
+            "en": "Ouzo / Anise",
+            "he": "אניס"
+          },
+          "items": [
+            {
+              "id": "arak_elite",
+              "order": 1,
+              "name": {
+                "en": "Arak Elite",
+                "he": "ערק עלית"
+              },
+              "price": "21 / 48",
+              "inStock": true
+            },
+            {
+              "id": "ouzo_12",
+              "order": 2,
+              "name": {
+                "en": "Ouzo 12",
+                "he": "אוזו 12"
+              },
+              "price": "33 / 61",
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "aperitif",
+          "order": 2,
+          "name": {
+            "en": "Aperitif",
+            "he": "אפרטיף"
+          },
+          "items": [
+            {
+              "id": "campari",
+              "order": 1,
+              "name": {
+                "en": "Campari",
+                "he": "קמפרי"
+              },
+              "price": "29 / 54",
+              "inStock": true
+            },
+            {
+              "id": "aperol",
+              "order": 2,
+              "name": {
+                "en": "Aperol",
+                "he": "אפרול"
+              },
+              "price": "24 / 54",
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "digestif",
+          "order": 3,
+          "name": {
+            "en": "Digestif",
+            "he": "דיז'סטיף"
+          },
+          "items": [
+            {
+              "id": "jagermeister",
+              "order": 1,
+              "name": {
+                "en": "Jagermeister",
+                "he": "יגרמייסטר"
+              },
+              "price": "29 / 54",
+              "inStock": true
+            },
+            {
+              "id": "fiegling",
+              "order": 2,
+              "name": {
+                "en": "Fiegling",
+                "he": "פידג'"
+              },
+              "price": "26 / 50",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vodka",
+      "order": 3,
+      "name": {
+        "en": "Vodka",
+        "he": "וודקה"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "vodka",
+          "order": 1,
+          "name": {
+            "en": "Vodka",
+            "he": "וודקה"
+          },
+          "items": [
+            {
+              "id": "finlandia",
+              "order": 1,
+              "name": {
+                "en": "Finlandia",
+                "he": "פינלנדיה"
+              },
+              "price": "21 / 40",
+              "inStock": true
+            },
+            {
+              "id": "belvedere",
+              "order": 2,
+              "name": {
+                "en": "Belvedere",
+                "he": "בלוודיר"
+              },
+              "price": "26 / 50",
+              "inStock": true
+            },
+            {
+              "id": "van_gogh_flavors",
+              "order": 3,
+              "name": {
+                "en": "Van Gogh Flavors",
+                "he": "וואך גוך בטעמים"
+              },
+              "price": "26 / 50",
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "gin",
+          "order": 2,
+          "name": {
+            "en": "Gin",
+            "he": "ג'ין"
+          },
+          "items": [
+            {
+              "id": "hendrick's_gin",
+              "order": 1,
+              "name": {
+                "en": "Hendrick's Gin",
+                "he": "הנדריקס"
+              },
+              "price": "33 / 64",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scotch_whisky",
+      "order": 4,
+      "name": {
+        "en": "Scotch Whisky",
+        "he": "וויסקי סקוטי"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "scotch_whisky",
+          "order": 1,
+          "name": {
+            "en": "Scotch Whisky",
+            "he": "וויסקי סקוטי"
+          },
+          "items": [
+            {
+              "id": "johnnie_walker_red",
+              "order": 1,
+              "name": {
+                "en": "Johnnie Walker Red",
+                "he": "ג'וני ווקר אדום"
+              },
+              "price": "29 / 54",
+              "inStock": true
+            },
+            {
+              "id": "johnnie_walker_black",
+              "order": 2,
+              "name": {
+                "en": "Johnnie Walker Black",
+                "he": "ג'וני ווקר שחור"
+              },
+              "price": "32 / 64",
+              "inStock": true
+            },
+            {
+              "id": "johnnie_walker_blue",
+              "order": 3,
+              "name": {
+                "en": "Johnnie Walker Blue",
+                "he": "ג'וני ווקר כחול"
+              },
+              "price": "105 / 190",
+              "inStock": true
+            },
+            {
+              "id": "jameson",
+              "order": 4,
+              "name": {
+                "en": "Jameson",
+                "he": "ג'יימסון"
+              },
+              "price": "21 / 42",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "general_whisky",
+      "order": 5,
+      "name": {
+        "en": "General Whisky",
+        "he": "וויסקי כללי"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "american_/_canadian_whiskey",
+          "order": 1,
+          "name": {
+            "en": "American / Canadian Whiskey",
+            "he": "וויסקי אמריקאי / קנדי"
+          },
+          "items": [
+            {
+              "id": "jack_daniel's",
+              "order": 1,
+              "name": {
+                "en": "Jack Daniel's",
+                "he": "ג'ק דניאלס"
+              },
+              "price": "25 / 50",
+              "inStock": true
+            },
+            {
+              "id": "gentleman_jack",
+              "order": 2,
+              "name": {
+                "en": "Gentleman Jack",
+                "he": "ג'נטלמן ג'ק"
+              },
+              "price": "32 / 60",
+              "inStock": true
+            },
+            {
+              "id": "monkey_shoulder",
+              "order": 3,
+              "name": {
+                "en": "Monkey Shoulder",
+                "he": "מאנקי שולדר"
+              },
+              "price": "32 / 60",
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "single_malt_whisky",
+          "order": 2,
+          "name": {
+            "en": "Single Malt Whisky",
+            "he": "וויסקי סינגל מאלט"
+          },
+          "items": [
+            {
+              "id": "glenfiddich_12",
+              "order": 1,
+              "name": {
+                "en": "Glenfiddich 12",
+                "he": "גלנפידיך 12"
+              },
+              "price": "38 / 64",
+              "inStock": true
+            },
+            {
+              "id": "glenfiddich_15",
+              "order": 2,
+              "name": {
+                "en": "Glenfiddich 15",
+                "he": "גלנפידיך 15"
+              },
+              "price": "48 / 74",
+              "inStock": true
+            },
+            {
+              "id": "glenmorangie_12",
+              "order": 3,
+              "name": {
+                "en": "Glenmorangie 12",
+                "he": "גלנמורנג'י 12"
+              },
+              "price": "26 / 50",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rum_&_liquor",
+      "order": 6,
+      "name": {
+        "en": "Rum & Liquor",
+        "he": "רום וליקר"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "rum",
+          "order": 1,
+          "name": {
+            "en": "Rum",
+            "he": "רום"
+          },
+          "items": [
+            {
+              "id": "captain_morgan_white",
+              "order": 1,
+              "name": {
+                "en": "Captain Morgan White",
+                "he": "קפטן מורגן לבן"
+              },
+              "price": "36 / 62",
+              "inStock": true
+            },
+            {
+              "id": "captain_morgan_spiced",
+              "order": 2,
+              "name": {
+                "en": "Captain Morgan Spiced",
+                "he": "קפטן מורגן ספייס"
+              },
+              "price": "36 / 62",
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "liqueur",
+          "order": 2,
+          "name": {
+            "en": "Liqueur",
+            "he": "ליקר"
+          },
+          "items": [
+            {
+              "id": "tubi_60",
+              "order": 1,
+              "name": {
+                "en": "Tubi 60",
+                "he": "טובי 60"
+              },
+              "price": "29 / 54",
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beer",
+      "order": 7,
+      "name": {
+        "en": "Beer",
+        "he": "בירה"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "beer",
+          "order": 1,
+          "name": {
+            "en": "Beer",
+            "he": "בירה"
+          },
+          "items": [
+            {
+              "id": "carlsberg",
+              "order": 1,
+              "name": {
+                "en": "Carlsberg",
+                "he": "קרלסברג"
+              },
+              "price": 34,
+              "inStock": true
+            },
+            {
+              "id": "kasteel_rouge",
+              "order": 2,
+              "name": {
+                "en": "Kasteel Rouge",
+                "he": "קסטיל רוג'"
+              },
+              "price": 38,
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wine",
+      "order": 8,
+      "name": {
+        "en": "Wine",
+        "he": "יין"
+      },
+      "showCategoryName": false,
+      "subCategories": [
+        {
+          "id": "red_wine",
+          "order": 1,
+          "name": {
+            "en": "Red Wine",
+            "he": "יין אדום"
+          },
+          "items": [
+            {
+              "id": "merlot",
+              "order": 1,
+              "name": {
+                "en": "Merlot",
+                "he": "מרלו"
+              },
+              "price": 46,
+              "inStock": true
+            },
+            {
+              "id": "cabernet_sauvignon",
+              "order": 2,
+              "name": {
+                "en": "Cabernet Sauvignon",
+                "he": "קברנה סובניון"
+              },
+              "price": 46,
+              "inStock": true
+            },
+            {
+              "id": "shiraz",
+              "order": 3,
+              "name": {
+                "en": "Shiraz",
+                "he": "שיראז"
+              },
+              "price": 48,
+              "inStock": true
+            },
+            {
+              "id": "lambrusco_red",
+              "order": 4,
+              "name": {
+                "en": "Lambrusco Red",
+                "he": "למברוסקו אדום"
+              },
+              "price": 32,
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "white_wine",
+          "order": 2,
+          "name": {
+            "en": "White Wine",
+            "he": "יין לבן"
+          },
+          "items": [
+            {
+              "id": "chardonnay",
+              "order": 1,
+              "name": {
+                "en": "Chardonnay",
+                "he": "שרדונה"
+              },
+              "price": 46,
+              "inStock": true
+            },
+            {
+              "id": "chablis",
+              "order": 2,
+              "name": {
+                "en": "Chablis",
+                "he": "שבלי"
+              },
+              "price": 58,
+              "inStock": true
+            },
+            {
+              "id": "cava",
+              "order": 3,
+              "name": {
+                "en": "Cava",
+                "he": "קאווה"
+              },
+              "price": 46,
+              "inStock": true
+            },
+            {
+              "id": "blue_nun_gewurzt",
+              "order": 4,
+              "name": {
+                "en": "Blue Nun Gewurzt",
+                "he": "בלו נאן גוורץ"
+              },
+              "price": 42,
+              "inStock": true
+            }
+          ]
+        },
+        {
+          "id": "rose_wine",
+          "order": 3,
+          "name": {
+            "en": "Rose Wine",
+            "he": "יין רוזה"
+          },
+          "items": [
+            {
+              "id": "mademoiselle_rose",
+              "order": 1,
+              "name": {
+                "en": "Mademoiselle Rose",
+                "he": "מדמוזל"
+              },
+              "price": 48,
+              "inStock": true
+            },
+            {
+              "id": "blush",
+              "order": 2,
+              "name": {
+                "en": "Blush",
+                "he": "בלאש"
+              },
+              "price": 42,
+              "inStock": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lastUpdated": "2026-05-04T13:24:48.861Z"
+}
